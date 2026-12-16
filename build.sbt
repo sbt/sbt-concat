@@ -13,8 +13,8 @@ developers += Developer(
 
 addSbtWeb("1.6.0-M4")
 
-scalaVersion := "2.12.21"
-crossScalaVersions := Seq("2.12.21", "3.9.0")
+scalaVersion := "2.13.18"
+crossScalaVersions := Seq("2.13.18", "3.9.0")
 
 pluginCrossBuild / sbtVersion := {
   scalaBinaryVersion.value match {
